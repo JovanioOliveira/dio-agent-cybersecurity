@@ -63,13 +63,13 @@ Sempre rode o hermes na pasta raiz do projeto para que ele encontre AGENTS.md, a
 
 |    Skill             |      Para que serve                               |       Experimente pedir                          |
 |----------------------|---------------------------------------------------|--------------------------------------------------|
-Análise de Vulnerabilidades	Conduz análise defensiva de falhas e riscos com formato padronizado de Impacto, Probabilidade e Severidade	"Tenho um servidor Ubuntu de laboratório exposto na internet, como devo analisar os riscos?"
-Plano de estudos	Organiza o que estudar, em que ordem e em quanto tempo	"Quero concluir este Bootcamp em 2 meses, me ajuda?"
-Destravar desafio	Conduz até a solução de um desafio sem dar a resposta pronta	"Travei nesse desafio, me ajuda?"
-Explicar conceito	Explica conceitos de forma simples, com analogias e exemplos	"Não entendi o que é uma API."
-Pesquisa na web	Responde dúvidas atuais com fontes citadas	"Qual a versão estável do Node hoje?"
-Revisão de portfólio	Dá feedback sobre o seu portfólio e GitHub	"O que falta no meu GitHub para uma vaga júnior?"
-Caminho AI Builder	Ajuda a escolher o próximo passo na Carreira AI Builder	"Qual Formação AI Builder combina comigo?"
+|Analise de Vulnerabilidade |  Conduz análise defendiva de falhas e riscos com formato padronizado de Impacto, Probabilidade e Severidade |"Tenho um servidor Ubuntu de laboratório|
+|Plano de Estudo |Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?"|
+|Destravar desafio|	Conduz até a solução de um desafio sem dar a resposta pronta|"Travei nesse desafio, me ajuda?"|
+|Explicar conceito|	Explica conceitos de forma simples, com analogias e exemplos|	"Não entendi o que é uma API."|
+|Pesquisa na web|	Responde dúvidas atuais com fontes citadas|	"Qual a versão estável do Node hoje?"|
+|Revisão de portfólio|	Dá feedback sobre o seu portfólio e GitHub|	"O que falta no meu GitHub para uma vaga júnior?"|
+|Caminho AI Builder|	Ajuda a escolher o próximo passo na Carreira AI Builder|"Qual Formação AI Builder combina comigo?"|
 
 📸 Evidências dos Testes
 
