@@ -60,29 +60,29 @@ Sempre rode o hermes na pasta raiz do projeto para que ele encontre AGENTS.md, a
 
 🧩 Skills Disponíveis
 
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |    Skill             |      Para que serve                               |       Experimente pedir                          |
 |----------------------|---------------------------------------------------|--------------------------------------------------|
 |Analise de            |  Conduz análise defendiva de falhas e riscos      |   "Tenho um servidor Ubuntu de laboratório       |
 |Vulberabilidade       |  com formato padronizado de Impacto, Probabili    |   exposto na internet, como devo analisar os     |
 |                      |  dade e Severidade                                |   riscos"                                        |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Plano de Estudo       |  Organiza o que estudar, em que ordem e em        |   "Quero concluir esse Bootcamp em 2 meses, me   |
 |                      |  quanto tempo                                     |   ajuda?"                                        |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Destravar Desafio     |  Conduz até a solução de um desafio sem dar       |   "Travei nesse desafio, me ajuda?"              |
 |                      |  a resposta pronta                                |                                                  |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Explicar Conceitos    |  Explica conceito de forma simples, com analo     |   "Não entendi o que é uma API."                 |
 |                      |  gia e exemplos                                   |                                                  |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Pesquisa na Web       |  Responde dúvidas atuais com fontes citadas       |   "Qual a versão estável do NODE hoje?"          |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Revisão de Portifólio |  Dá feedback sobre o seu portifólio e GitHub      | "O que falta no meu GitHub para uma vaga junior?"| 
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 |Caminho AI Builder    |  Ajuda a escolher o próximo passo na carreira     |   "Qual formação AI Builder combina comigo?"     |
 |                      |  AI Builder                                       |                                                  |
-|----------------------|---------------------------------------------------|--------------------------------------------------|
+
 
 📸 Evidências dos Testes
 
