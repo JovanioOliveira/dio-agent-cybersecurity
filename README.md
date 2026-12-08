@@ -63,20 +63,13 @@ Sempre rode o hermes na pasta raiz do projeto para que ele encontre AGENTS.md, a
 
 |    Skill             |      Para que serve                               |       Experimente pedir                          |
 |----------------------|---------------------------------------------------|--------------------------------------------------|
-|Analise de            |  Conduz análise defendiva de falhas e riscos      |   "Tenho um servidor Ubuntu de laboratório       |
-|Vulberabilidade       |  com formato padronizado de Impacto, Probabili    |   exposto na internet, como devo analisar os     |
-|                      |  dade e Severidade                                |   riscos"                                        |
-|Plano de Estudo       |  Organiza o que estudar, em que ordem e em        |   "Quero concluir esse Bootcamp em 2 meses, me   |
-|                      |  quanto tempo                                     |   ajuda?"                                        |
-|Destravar Desafio     |  Conduz até a solução de um desafio sem dar       |   "Travei nesse desafio, me ajuda?"              |
-|                      |  a resposta pronta                                |                                                  |
-|Explicar Conceitos    |  Explica conceito de forma simples, com analo     |   "Não entendi o que é uma API."                 |
-|                      |  gia e exemplos                                   |                                                  |
-|Pesquisa na Web       |  Responde dúvidas atuais com fontes citadas       |   "Qual a versão estável do NODE hoje?"          |
-|Revisão de Portifólio |  Dá feedback sobre o seu portifólio e GitHub      | "O que falta no meu GitHub para uma vaga junior?"| 
-|Caminho AI Builder    |  Ajuda a escolher o próximo passo na carreira     |   "Qual formação AI Builder combina comigo?"     |
-|                      |  AI Builder                                       |                                                  |
-
+Análise de Vulnerabilidades	Conduz análise defensiva de falhas e riscos com formato padronizado de Impacto, Probabilidade e Severidade	"Tenho um servidor Ubuntu de laboratório exposto na internet, como devo analisar os riscos?"
+Plano de estudos	Organiza o que estudar, em que ordem e em quanto tempo	"Quero concluir este Bootcamp em 2 meses, me ajuda?"
+Destravar desafio	Conduz até a solução de um desafio sem dar a resposta pronta	"Travei nesse desafio, me ajuda?"
+Explicar conceito	Explica conceitos de forma simples, com analogias e exemplos	"Não entendi o que é uma API."
+Pesquisa na web	Responde dúvidas atuais com fontes citadas	"Qual a versão estável do Node hoje?"
+Revisão de portfólio	Dá feedback sobre o seu portfólio e GitHub	"O que falta no meu GitHub para uma vaga júnior?"
+Caminho AI Builder	Ajuda a escolher o próximo passo na Carreira AI Builder	"Qual Formação AI Builder combina comigo?"
 
 📸 Evidências dos Testes
 
